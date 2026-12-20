@@ -1,0 +1,27 @@
+[submodule "Capture"]
+	path = Capture
+	url = https://github.com/Yung1sclan/Capture.git
+[submodule "DropZone"]
+	path = DropZone
+	url = https://github.com/Yung1sclan/DropZone.git
+[submodule "Flow"]
+	path = Flow
+	url = https://github.com/Yung1sclan/Flow.git
+[submodule "Mixdown"]
+	path = Mixdown
+	url = https://github.com/Yung1sclan/Mixdown.git
+[submodule "Pinpoint"]
+	path = Pinpoint
+	url = https://github.com/Yung1sclan/Pinpoint.git
+[submodule "Relay"]
+	path = Relay
+	url = https://github.com/Yung1sclan/Relay.git
+[submodule "SaveVault"]
+	path = SaveVault
+	url = https://github.com/Yung1sclan/SaveVault.git
+[submodule "Space"]
+	path = Space
+	url = https://github.com/Yung1sclan/Space.git
+[submodule "Universal-Converter"]
+	path = Universal-Converter
+	url = https://github.com/Yung1sclan/Universal-Converter.git
